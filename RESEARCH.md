@@ -6,12 +6,15 @@ I compared Logistic Regression and LinearSVC using the same labelled dataset and
 
 **Evaluation method:** Out of 600 labelled reviews, 480 were used for training and 120 for testing. I used an 80:20 stratified split with `random_state=42`.
 
+
 | Approach | Theme accuracy | Sentiment accuracy | Cost per 1,000 reviews | Notes |
 | --- | ---: | ---: | --- | --- |
-| Keywords and rules | Not measured | Not measured | No API cost | Not selected |
-| Logistic Regression | 86.67% | 82.50% | Local processing; runtime not measured | First ML experiment |
-| LinearSVC | 90.00% | 84.17% | Local processing; runtime not measured | Selected model |
-| AI model | Not used | Not used | Not applicable | No external API required |
+| Logistic Regression | 86.67% | 82.50% | ₹0 external API/cloud charges | Runs locally |
+| LinearSVC | 90.00% | 84.17% | ₹0 external API/cloud charges | Runs locally; selected model |
+
+
+Both Logistic Regression and LinearSVC run locally using Scikit-learn. They do not require paid AI APIs or cloud services. Therefore, the external API and cloud processing cost is ₹0 per 1,000 reviews when using an existing computer. Electricity and hardware costs were not measured and are excluded from this comparison.
+
 
 Both trained models used word-level and character-level TF-IDF features.
 
